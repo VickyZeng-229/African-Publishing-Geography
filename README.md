@@ -1,4 +1,4 @@
-# Group 7 Dataset
+# Dataset
 
 **Description:**
 **Source & License:**
