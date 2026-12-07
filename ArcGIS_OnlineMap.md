@@ -1,4 +1,4 @@
-# Group 7 — ArcGIS Online Map
+# ArcGIS Online Map
 
 ## Public ArcGIS Map Link
 1.  [View Adichie Top 5 Publication Places map](https://arcg.is/1uvOHO0)
